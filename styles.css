@@ -1,0 +1,364 @@
+:root {
+  --bg-blush: #fff5f8;
+  --bg-white: #ffffff;
+  --pink-soft: #fce4ec;
+  --pink-medium: #f48fb1;
+  --pink-dark: #c2185b;
+  --burgundy: #5c1633;
+  --text-main: #33292d;
+  --text-muted: #6e5a62;
+  --shadow: 0 10px 30px rgba(194, 24, 91, 0.08);
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-blush);
+  color: var(--text-main);
+  line-height: 1.65;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #f8bbd0;
+  padding: 0.9rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.55rem;
+  color: var(--burgundy);
+  text-decoration: none;
+}
+
+p {
+  margin-bottom: 100px; /* Ajusta el valor según el espacio deseado */
+}   
+
+.brand strong {
+  color: var(--pink-dark);
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--pink-medium);
+}
+
+nav {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  font-size: 0.92rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--pink-dark);
+}
+
+.hero {
+ .hero {
+  position: relative;
+  overflow: hidden; /* evita que al mover la imagen se salga de la sección */
+}
+
+.hero-bg-img {
+  position: absolute;
+  inset: 0; /* equivale a top: 0; right: 0; bottom: 0; left: 0 */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center; /* mueve el encuadre: ej. "center top", "50% 20%", etc. */
+  opacity: 0.25; /* ajusta qué tan visible se ve la imagen */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+}
+
+.badge {
+  display: inline-block;
+  background: var(--pink-dark);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.4rem 1rem;
+  border-radius: 50px;
+  margin-bottom: 1.1rem;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.3rem, 5vw, 3.6rem);
+  color: var(--burgundy);
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--pink-dark);
+  margin-bottom: 1.1rem;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  color: var(--text-muted);
+  font-size: 1.03rem;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.85rem 1.8rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform 0.2s;
+}
+
+.btn-primary {
+  background: var(--pink-dark);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(194, 24, 91, 0.25);
+}
+
+.btn-secondary {
+  background: #fff;
+  color: var(--burgundy);
+  border: 2px solid var(--pink-medium);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+section {
+  padding: 4.2rem 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2.6rem;
+}
+
+.section-title h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.15rem;
+  color: var(--burgundy);
+  margin-bottom: 0.4rem;
+}
+
+.section-title p {
+  color: var(--text-muted);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.7rem;
+}
+
+.card {
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid #fce4ec;
+  transition: transform 0.25s;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: unset;
+  padding: 1.1rem;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  color: var(--burgundy);
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.card p {
+  flex-grow: 1;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.price {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--pink-dark);
+  background: var(--pink-soft);
+  padding: 0.35rem 0.9rem;
+  border-radius: 50px;
+  font-size: 0.92rem;
+}
+
+.ca {
+  font-weight: 600;
+  color: var(--pink-dark);
+}
+
+.story-box {
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 2.3rem;
+  box-shadow: var(--shadow);
+  max-width: 900px;
+  margin: 0 auto;
+  border-left: 6px solid var(--pink-dark);
+}
+
+.story-box p {
+  margin-bottom: 1.1rem;
+}
+
+.pitch-section {
+  background: linear-gradient(135deg, var(--burgundy), #880e4f);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 2.8rem 2.3rem;
+  max-width: 950px;
+  margin: 0 auto;
+  box-shadow: var(--shadow);
+}
+
+.pitch-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffd6e5;
+}
+
+.pitch-section p {
+  margin-bottom: 1rem;
+  font-size: 1.03rem;
+}
+
+.plan-item {
+  background: #fff;
+  padding: 1.4rem;
+  border-radius: 14px;
+  border: 1px solid #f8bbd0;
+}
+
+.plan-item span {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--pink-dark);
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.plan-item h4 {
+  color: var(--burgundy);
+  margin-bottom: 0.45rem;
+}
+
+.promo-banner {
+  background: #fff0f5;
+  border: 2px dashed var(--pink-dark);
+  border-radius: var(--radius);
+  padding: 2.3rem;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.promo-banner h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--burgundy);
+  margin-bottom: 0.8rem;
+}
+
+.team-card {
+  text-align: center;
+}
+
+.team-card .role-tag {
+  display: inline-block;
+  align-self: center;
+  background: var(--burgundy);
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 50px;
+  margin-bottom: 0.8rem;
+}
+
+footer {
+  background: var(--burgundy);
+  color: #fce4ec;
+  text-align: center;
+  padding: 2.2rem 5%;
+  margin-top: 2rem;
+}
+
+footer p {
+  font-size: 0.9rem;
+  opacity: 0.92;
+}
